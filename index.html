@@ -1,0 +1,931 @@
+<!doctype html>
+<html lang="en" data-theme="midnight">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Horizon 2026 — A Grand Tribute of Gratitude | Eastern Province Appreciation Website</title>
+    <meta
+      name="description"
+      content="A personal HND in Information Technology student digital appreciation tribute from ATI Trincomalee, Eastern Province, Sri Lanka, celebrating AI Horizon 2026."
+    />
+    <meta name="author" content="HND in Information Technology Student, ATI Trincomalee" />
+    <meta name="keywords" content="AI Horizon 2026, ATI Trincomalee, Eastern Province Sri Lanka, Robotics Expo 2026, AI Literacy Programme, Appreciation Awarding Ceremony, HND IT" />
+    <meta property="og:title" content="AI Horizon 2026 — A Grand Tribute of Gratitude" />
+    <meta
+      property="og:description"
+      content="Celebrating Innovation, Inspiring Minds, Appreciating Excellence. A heartfelt student tribute from ATI Trincomalee and the Eastern Province."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- Ambient Neural Constellation Canvas -->
+    <canvas id="neural-canvas" class="neural-canvas" aria-hidden="true"></canvas>
+
+    <!-- Primary 3-Zone Header -->
+    <header class="site-header" id="site-header">
+      <div class="container header-inner">
+        <!-- Zone 1: Single-line Brand Wordmark -->
+        <a href="#home" class="brand-wordmark" data-route="home" aria-label="AI Horizon 2026 Home">
+          <svg class="brand-emblem" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <polygon points="12,2 21,7 21,17 12,22 3,17 3,7" stroke="currentColor" stroke-width="1.5" />
+            <circle cx="12" cy="12" r="3" stroke="#00D9FF" stroke-width="1.5" />
+            <line x1="12" y1="2" x2="12" y2="9" stroke="#D4AF37" stroke-width="1.5" />
+          </svg>
+          <span>AI Horizon 2026</span>
+        </a>
+
+        <!-- Zone 2: Concise Single-Line Navigation Links -->
+        <nav class="primary-nav" aria-label="Primary Navigation">
+          <a href="#home" class="nav-link" data-route="home">Home</a>
+          <a href="#about" class="nav-link" data-route="about">About</a>
+          <a href="#events" class="nav-link" data-route="events">Events</a>
+          <a href="#messages" class="nav-link" data-route="messages">Messages</a>
+          <a href="#gallery" class="nav-link" data-route="gallery">Gallery</a>
+        </nav>
+
+        <!-- Zone 3: Single Primary Action + Mobile Drawer Trigger -->
+        <div class="header-actions">
+          <a href="#creator" class="btn btn-gold btn-sm header-cta" data-route="creator">Write Tribute</a>
+          <button
+            type="button"
+            class="mobile-menu-btn"
+            id="mobile-menu-btn"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-drawer"
+          >
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <line x1="3" y1="6" x2="21" y2="6" />
+              <line x1="3" y1="12" x2="21" y2="12" />
+              <line x1="3" y1="18" x2="21" y2="18" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <div class="mobile-drawer-backdrop" id="mobile-drawer-backdrop"></div>
+      <nav class="mobile-drawer-panel" aria-label="Mobile Navigation">
+        <div class="mobile-drawer-head">
+          <span class="mobile-drawer-title">Navigation</span>
+          <button type="button" class="icon-btn" id="mobile-drawer-close" aria-label="Close navigation menu">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18" />
+              <line x1="6" y1="6" x2="18" y2="18" />
+            </svg>
+          </button>
+        </div>
+        <div class="mobile-nav-list">
+          <a href="#home" class="mobile-nav-link" data-route="home">01. Home</a>
+          <a href="#about" class="mobile-nav-link" data-route="about">02. About AI Horizon</a>
+          <a href="#events" class="mobile-nav-link" data-route="events">03. Events &amp; Activities</a>
+          <a href="#messages" class="mobile-nav-link" data-route="messages">04. Special Messages</a>
+          <a href="#creator" class="mobile-nav-link" data-route="creator">05. Message Creator</a>
+          <a href="#cards" class="mobile-nav-link" data-route="cards">06. Digital Cards</a>
+          <a href="#gallery" class="mobile-nav-link" data-route="gallery">07. Event Gallery</a>
+          <a href="#feedback" class="mobile-nav-link" data-route="feedback">08. Contact &amp; Feedback</a>
+        </div>
+        <div class="mobile-drawer-theme">
+          <label for="mobile-theme-select" class="field-label">Visual Theme</label>
+          <select id="mobile-theme-select" class="form-select theme-select-sync">
+            <option value="midnight">Midnight Navy &amp; Gold</option>
+            <option value="obsidian">Deep Obsidian &amp; Cyan</option>
+            <option value="archival">Archival Light Tribute</option>
+          </select>
+        </div>
+      </nav>
+    </div>
+
+    <!-- Main Content -->
+    <main id="main-content" class="site-main">
+      <!-- Workspace Sub-Navigation & Theme Toolbar (8 Pages + Theme Switcher) -->
+      <div class="page-toolbar" role="region" aria-label="Pages and Theme Controls">
+        <div class="container page-toolbar-inner">
+          <nav class="page-tabs" aria-label="All Website Pages">
+            <a href="#home" class="page-tab" data-route="home">01. Home</a>
+            <a href="#about" class="page-tab" data-route="about">02. About</a>
+            <a href="#events" class="page-tab" data-route="events">03. Events</a>
+            <a href="#messages" class="page-tab" data-route="messages">04. Messages</a>
+            <a href="#creator" class="page-tab" data-route="creator">05. Creator</a>
+            <a href="#cards" class="page-tab" data-route="cards">06. Cards</a>
+            <a href="#gallery" class="page-tab" data-route="gallery">07. Gallery</a>
+            <a href="#feedback" class="page-tab" data-route="feedback">08. Feedback</a>
+          </nav>
+
+          <div class="toolbar-controls">
+            <button type="button" class="btn-ghost btn-sm" id="view-mode-toggle" title="Switch between focused page view and continuous scroll">
+              View All Pages
+            </button>
+            <label for="theme-select" class="sr-only">Select Theme</label>
+            <select id="theme-select" class="theme-select theme-select-sync" aria-label="Select visual theme">
+              <option value="midnight">Midnight Navy</option>
+              <option value="obsidian">Deep Obsidian</option>
+              <option value="archival">Archival Light</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <!-- =================================================================
+           PAGE 1: HOME PAGE
+           ================================================================= -->
+      <section id="page-home" class="page-section is-active" data-page="home" aria-labelledby="hero-heading">
+        <div class="container">
+          <!-- Hero Composition -->
+          <div class="hero-grid">
+            <div class="hero-copy">
+              <p class="eyebrow-meta">
+                <span>ATI Trincomalee</span>
+                <span aria-hidden="true">·</span>
+                <span>Eastern Province, Sri Lanka</span>
+                <span aria-hidden="true">·</span>
+                <span class="mono-num">December 2026</span>
+              </p>
+
+              <h1 id="hero-heading" class="hero-title">
+                A GRAND THANK YOU – <span class="gold-gradient-text">AI HORIZON 2026</span>
+              </h1>
+
+              <p class="hero-subtitle">
+                Celebrating Innovation, Inspiring Minds, Appreciating Excellence.
+              </p>
+
+              <p class="hero-events-line">
+                AI Horizon – Grand Final <span aria-hidden="true">·</span> Robotics Expo <span aria-hidden="true">·</span> AI Literacy Programme <span aria-hidden="true">·</span> Appreciation Awarding Ceremony
+              </p>
+
+              <p class="hero-intro">
+                Created by an HND in Information Technology student at ATI Trincomalee, this digital tribute honors every organizer, lecturer, mentor, coordinator, judge, volunteer, participant, and supporter across the Eastern Province.
+              </p>
+
+              <div class="hero-actions">
+                <a href="#messages" class="btn btn-gold" data-route="messages">Explore Gratitude Wall</a>
+                <a href="#creator" class="btn btn-electric" data-route="creator">Create Personal Tribute</a>
+              </div>
+            </div>
+
+            <div class="hero-media">
+              <figure class="hero-figure">
+                <div class="img-fallback-frame">
+                  <img
+                    src="/src/assets/images/hero_ai_horizon_1796316408885.jpg"
+                    alt="Futuristic cyan circuit horizon converging toward a warm metallic gold sunrise crest"
+                    class="hero-img"
+                    referrerpolicy="no-referrer"
+                    onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                  />
+                  <div class="media-fallback" style="display: none;">
+                    <span>AI Horizon 2026 · Eastern Province</span>
+                  </div>
+                </div>
+                <figcaption class="figure-caption">
+                  Fig. 1 — Futuristic AI Horizon digital illustration celebrating technological innovation in the Eastern Province.
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+
+          <!-- Heartfelt Message Band -->
+          <article class="tribute-statement-panel reveal-on-scroll" aria-labelledby="heartfelt-heading">
+            <div class="statement-header">
+              <span class="section-index mono-num">01 / Heartfelt Tribute</span>
+              <h2 id="heartfelt-heading" class="section-heading">A Message of Sincere Gratitude</h2>
+            </div>
+            <blockquote class="statement-quote">
+              “Every innovation begins with an opportunity. Every achievement is made possible through dedication, guidance, and teamwork. AI Horizon 2026 has been more than an event; it has been a journey of learning, creativity, collaboration, and inspiration. From ATI Trincomalee and the Eastern Province, we extend our sincere gratitude to everyone who made this experience unforgettable.”
+            </blockquote>
+            <p class="statement-body">
+              From ATI Trincomalee and the Eastern Province, we proudly extend our heartfelt gratitude to everyone who made AI Horizon 2026 a memorable journey of innovation, knowledge, creativity, and inspiration. Your dedication, guidance, encouragement, and support have made a lasting impact on every participant. This website is our small way of saying a BIG THANK YOU!
+            </p>
+          </article>
+
+          <!-- Featured Appreciation Cards -->
+          <div class="section-block reveal-on-scroll">
+            <div class="section-head-row">
+              <div>
+                <span class="section-index mono-num">02 / Featured Recognition</span>
+                <h2 class="section-heading">Four Pillars of AI Horizon 2026</h2>
+              </div>
+              <a href="#events" class="text-link" data-route="events">View All Four Events &rarr;</a>
+            </div>
+
+            <div class="featured-grid">
+              <article class="glass-card featured-card">
+                <span class="card-kicker mono-num">Event 01 · Grand Final</span>
+                <h3 class="card-title">AI Horizon Grand Final 2026</h3>
+                <p class="card-text">
+                  Honoring the organizers, judges, mentors, and student innovators who brought Artificial Intelligence solutions to life.
+                </p>
+                <a href="#events" class="card-action" data-route="events" data-event-focus="grand-final">Read Tribute &rarr;</a>
+              </article>
+
+              <article class="glass-card featured-card">
+                <span class="card-kicker mono-num">Event 02 · Engineering</span>
+                <h3 class="card-title">Robotics Expo 2026</h3>
+                <p class="card-text">
+                  Appreciating the robotics experts, coordinators, and builders who turned practical hardware creativity into live demonstrations.
+                </p>
+                <a href="#events" class="card-action" data-route="events" data-event-focus="robotics-expo">Read Tribute &rarr;</a>
+              </article>
+
+              <article class="glass-card featured-card">
+                <span class="card-kicker mono-num">Event 03 · Education</span>
+                <h3 class="card-title">AI Literacy Programme 2026</h3>
+                <p class="card-text">
+                  Thanking trainers and educators who expanded Artificial Intelligence awareness and digital literacy across communities.
+                </p>
+                <a href="#events" class="card-action" data-route="events" data-event-focus="ai-literacy">Read Tribute &rarr;</a>
+              </article>
+
+              <article class="glass-card featured-card">
+                <span class="card-kicker mono-num">Event 04 · December 2026</span>
+                <h3 class="card-title">Appreciation Awarding Ceremony</h3>
+                <p class="card-text">
+                  Celebrating collective dedication, teamwork, and recognition for everyone who shaped this memorable chapter.
+                </p>
+                <a href="#events" class="card-action" data-route="events" data-event-focus="award-ceremony">Read Tribute &rarr;</a>
+              </article>
+            </div>
+          </div>
+
+          <!-- Closing Hero Tribute Letter -->
+          <article class="closing-letter reveal-on-scroll" aria-labelledby="closing-letter-heading">
+            <span class="section-index mono-num">03 / Student Proclamation</span>
+            <h2 id="closing-letter-heading" class="section-heading">
+              From ATI Trincomalee to the Eastern Province, with hearts full of gratitude – THANK YOU, AI HORIZON 2026!
+            </h2>
+            <p class="letter-prose">
+              To every organizer, lecturer, mentor, coordinator, judge, volunteer, participant, supporter, and every individual who contributed to this incredible journey: Your dedication has inspired us, your knowledge has empowered us, and your support has encouraged us to dream bigger.
+            </p>
+            <p class="letter-prose">
+              AI Horizon 2026 will always remain a memorable chapter of learning, innovation, teamwork, and achievement.
+            </p>
+            <p class="letter-motto gold-gradient-text">
+              Together We Innovate. Together We Inspire. Together We Appreciate.
+            </p>
+            <div class="letter-signature">
+              <p>With Respect and Heartfelt Gratitude,</p>
+              <strong>An HND IT Student · ATI Trincomalee · Eastern Province, Sri Lanka · December 2026</strong>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           PAGE 2: ABOUT AI HORIZON 2026
+           ================================================================= -->
+      <section id="page-about" class="page-section" data-page="about" aria-labelledby="about-heading" hidden>
+        <div class="container">
+          <div class="page-header">
+            <span class="section-index mono-num">Page 02 · Project Overview</span>
+            <h1 id="about-heading" class="page-title">About AI Horizon 2026 Appreciation Project</h1>
+            <p class="page-lead">
+              This digital appreciation website is created by an HND IT student from ATI Trincomalee to recognize and thank everyone who contributed to AI Horizon 2026 and its associated educational and technological activities.
+            </p>
+          </div>
+
+          <div class="notice-banner" role="note">
+            <strong>Academic &amp; Personal Tribute Notice:</strong> This website is a personal HND in Information Technology student appreciation project representing gratitude from ATI Trincomalee and the Eastern Province. It is not an official institutional portal of ATI or AI Horizon. No fictional results, award winners, staff names, sponsors, or statistics are presented as fact.
+          </div>
+
+          <div class="about-grid">
+            <article class="glass-card about-card">
+              <span class="card-kicker mono-num">01. About the Project</span>
+              <h2 class="card-title">Purpose &amp; Student Initiative</h2>
+              <p class="card-text">
+                Built using semantic HTML5, modern CSS3, and modular ES6+ vanilla JavaScript, this interactive web application serves both as an authentic digital tribute for AI Horizon 2026 and as a practical demonstration of responsive web engineering, DOM manipulation, client-side validation, and persistent browser storage.
+              </p>
+            </article>
+
+            <article class="glass-card about-card">
+              <span class="card-kicker mono-num">02. Mission</span>
+              <h2 class="card-title">Recognizing Collective Effort</h2>
+              <p class="card-text">
+                To recognize the efforts, dedication, knowledge-sharing, and collaboration of everyone who contributed to the successful experience of AI Horizon 2026.
+              </p>
+            </article>
+
+            <article class="glass-card about-card">
+              <span class="card-kicker mono-num">03. Vision</span>
+              <h2 class="card-title">Inspiring Future Innovators</h2>
+              <p class="card-text">
+                To inspire future generations of students in the Eastern Province to explore Artificial Intelligence, Robotics, emerging technologies, and innovation.
+              </p>
+            </article>
+          </div>
+
+          <!-- Core Values -->
+          <div class="section-block">
+            <span class="section-index mono-num">04. Guiding Principles</span>
+            <h2 class="section-heading">Seven Core Values</h2>
+            <div class="values-grid" id="core-values-grid">
+              <!-- Populated cleanly via JS -->
+            </div>
+          </div>
+
+          <!-- Editable Personalization Section (No Invented Names) -->
+          <div class="section-block">
+            <div class="glass-card editable-panel">
+              <div class="section-head-row">
+                <div>
+                  <span class="section-index mono-num">05. Student Customization</span>
+                  <h2 class="section-heading">Editable Acknowledgements Directory</h2>
+                  <p class="card-text">
+                    Because this is a personal tribute and authentic names belong to your real experience, you can record verified names of your lecturers, coordinators, mentors, or team members below. Entries are saved only in your browser's <code>localStorage</code>.
+                  </p>
+                </div>
+              </div>
+
+              <form id="acknowledgement-form" class="inline-form" novalidate>
+                <div class="form-row-3">
+                  <div class="form-group">
+                    <label for="ack-role" class="field-label">Role / Group</label>
+                    <input type="text" id="ack-role" class="form-input" placeholder="e.g., HND IT Lecturer or Coordinator" required />
+                  </div>
+                  <div class="form-group">
+                    <label for="ack-name" class="field-label">Verified Name</label>
+                    <input type="text" id="ack-name" class="form-input" placeholder="Enter authentic name" required />
+                  </div>
+                  <div class="form-group">
+                    <label for="ack-note" class="field-label">Gratitude Note</label>
+                    <input type="text" id="ack-note" class="form-input" placeholder="Short appreciation note" required />
+                  </div>
+                </div>
+                <div class="form-actions">
+                  <button type="submit" class="btn btn-gold btn-sm">Add to Local Directory</button>
+                  <button type="button" id="clear-acks-btn" class="btn btn-ghost btn-sm">Clear Custom Entries</button>
+                </div>
+              </form>
+
+              <div id="acknowledgements-list" class="ack-list" aria-live="polite">
+                <!-- Populated via JS -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           PAGE 3: EVENTS & ACTIVITIES
+           ================================================================= -->
+      <section id="page-events" class="page-section" data-page="events" aria-labelledby="events-heading" hidden>
+        <div class="container">
+          <div class="page-header">
+            <span class="section-index mono-num">Page 03 · Event Showcase</span>
+            <h1 id="events-heading" class="page-title">Events &amp; Activities of AI Horizon 2026</h1>
+            <p class="page-lead">
+              Explore the four signature milestones of AI Horizon 2026 across the Eastern Province and the heartfelt appreciation dedicated to each gathering.
+            </p>
+          </div>
+
+          <!-- Interactive Event Selector Tabs -->
+          <div class="segmented-bar" role="tablist" aria-label="Filter Events">
+            <button type="button" class="seg-btn is-active" data-event-filter="all" role="tab" aria-selected="true">All Four Events</button>
+            <button type="button" class="seg-btn" data-event-filter="grand-final" role="tab" aria-selected="false">01. Grand Final</button>
+            <button type="button" class="seg-btn" data-event-filter="robotics-expo" role="tab" aria-selected="false">02. Robotics Expo</button>
+            <button type="button" class="seg-btn" data-event-filter="ai-literacy" role="tab" aria-selected="false">03. AI Literacy</button>
+            <button type="button" class="seg-btn" data-event-filter="award-ceremony" role="tab" aria-selected="false">04. Award Ceremony</button>
+          </div>
+
+          <div id="events-showcase-list" class="events-stack">
+            <!-- Dynamically rendered from data.js -->
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           PAGE 4: SPECIAL APPRECIATION & THANK YOU MESSAGES
+           ================================================================= -->
+      <section id="page-messages" class="page-section" data-page="messages" aria-labelledby="messages-heading" hidden>
+        <div class="container">
+          <div class="page-header">
+            <span class="section-index mono-num">Page 04 · Gratitude Archive</span>
+            <h1 id="messages-heading" class="page-title">Special Appreciation &amp; Thank You Messages</h1>
+            <p class="page-lead">
+              Browse respectful appreciation tributes curated for every group behind AI Horizon 2026. Search by keyword, filter by category, save favourites, or copy messages to share.
+            </p>
+          </div>
+
+          <!-- Filter & Search Controls -->
+          <div class="glass-card controls-panel">
+            <div class="controls-grid">
+              <div class="form-group">
+                <label for="msg-search" class="field-label">Search Messages</label>
+                <input
+                  type="search"
+                  id="msg-search"
+                  class="form-input"
+                  placeholder="Search by role, keyword, or message text..."
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="msg-category" class="field-label">Filter by Category</label>
+                <select id="msg-category" class="form-select">
+                  <option value="all">All 12 Categories</option>
+                </select>
+              </div>
+
+              <div class="form-group controls-toggle-group">
+                <span class="field-label">Saved Favourites</span>
+                <button type="button" id="toggle-favourites-btn" class="btn btn-outline-gold" aria-pressed="false">
+                  Show Favourites (<span id="fav-count" class="mono-num">0</span>)
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="results-meta-row">
+            <p id="messages-status-text" class="meta-text" aria-live="polite"></p>
+            <button type="button" id="reset-msg-filters" class="text-link-btn" hidden>Reset Filters</button>
+          </div>
+
+          <div id="messages-grid" class="messages-grid">
+            <!-- Populated via messages.js -->
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           PAGE 5: PERSONAL THANK YOU MESSAGE CREATOR
+           ================================================================= -->
+      <section id="page-creator" class="page-section" data-page="creator" aria-labelledby="creator-heading" hidden>
+        <div class="container">
+          <div class="page-header">
+            <span class="section-index mono-num">Page 05 · Interactive Generator</span>
+            <h1 id="creator-heading" class="page-title">Personal Thank You Message Creator</h1>
+            <p class="page-lead">
+              Compose a personalized, respectful appreciation letter from ATI Trincomalee and the Eastern Province with live formatting, validation, and local saving.
+            </p>
+          </div>
+
+          <div class="split-workspace">
+            <!-- Creator Form -->
+            <form id="creator-form" class="glass-card form-card" novalidate>
+              <h2 class="panel-title">Tribute Details</h2>
+
+              <div class="form-group">
+                <label for="creator-student-name" class="field-label">Your Name (Student Name) <span aria-hidden="true">*</span></label>
+                <input
+                  type="text"
+                  id="creator-student-name"
+                  class="form-input"
+                  placeholder="Enter your name"
+                  required
+                  minlength="2"
+                />
+                <span class="field-error" id="err-student-name" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="creator-recipient-name" class="field-label">Recipient Name <span aria-hidden="true">*</span></label>
+                <input
+                  type="text"
+                  id="creator-recipient-name"
+                  class="form-input"
+                  placeholder="Enter recipient's name or title"
+                  required
+                  minlength="2"
+                />
+                <span class="field-error" id="err-recipient-name" role="alert"></span>
+              </div>
+
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="creator-category" class="field-label">Recipient Category <span aria-hidden="true">*</span></label>
+                  <select id="creator-category" class="form-select" required>
+                    <option value="">Select category...</option>
+                  </select>
+                  <span class="field-error" id="err-creator-category" role="alert"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="creator-event" class="field-label">Related Event <span aria-hidden="true">*</span></label>
+                  <select id="creator-event" class="form-select" required>
+                    <option value="all">All AI Horizon 2026 Events</option>
+                    <option value="AI Horizon Grand Final 2026">AI Horizon Grand Final 2026</option>
+                    <option value="Robotics Expo 2026">Robotics Expo 2026</option>
+                    <option value="AI Literacy Programme 2026">AI Literacy Programme 2026</option>
+                    <option value="Appreciation Awarding Ceremony – December 2026">Appreciation Awarding Ceremony – December 2026</option>
+                  </select>
+                  <span class="field-error" id="err-creator-event" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="creator-custom-note" class="field-label">Custom Appreciation Note (Optional)</label>
+                <textarea
+                  id="creator-custom-note"
+                  class="form-textarea"
+                  rows="4"
+                  maxlength="600"
+                  placeholder="Add a personal memory, guidance note, or specific thank-you paragraph..."
+                ></textarea>
+                <div class="char-count-row">
+                  <span class="meta-text">Will be woven respectfully into the letter body.</span>
+                  <span id="creator-char-count" class="meta-text mono-num">0 / 600</span>
+                </div>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-gold">Generate Message</button>
+                <button type="button" id="creator-copy-btn" class="btn btn-electric">Copy Message</button>
+                <button type="button" id="creator-save-btn" class="btn btn-outline-gold">Save Locally</button>
+                <button type="button" id="creator-reset-btn" class="btn btn-ghost">Reset Form</button>
+              </div>
+            </form>
+
+            <!-- Live Letter Preview -->
+            <div class="glass-card preview-card">
+              <div class="preview-header">
+                <span class="section-index mono-num">Live Preview</span>
+                <span class="meta-text">Eastern Province Tribute Format</span>
+              </div>
+              <pre id="creator-live-preview" class="letter-preview-box" aria-live="polite"></pre>
+
+              <div class="saved-tributes-block">
+                <h3 class="subsection-title">Saved Local Tributes (<span id="saved-msg-count" class="mono-num">0</span>)</h3>
+                <div id="saved-messages-list" class="saved-list"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           PAGE 6: DIGITAL APPRECIATION CARDS
+           ================================================================= -->
+      <section id="page-cards" class="page-section" data-page="cards" aria-labelledby="cards-heading" hidden>
+        <div class="container">
+          <div class="page-header">
+            <span class="section-index mono-num">Page 06 · Digital Tribute Studio</span>
+            <h1 id="cards-heading" class="page-title">Digital Appreciation Cards</h1>
+            <p class="page-lead">
+              Customize futuristic navy-and-gold digital appreciation cards with dynamic typography and export high-resolution PNG cards directly in your browser.
+            </p>
+          </div>
+
+          <div class="split-workspace">
+            <!-- Card Controls -->
+            <form id="card-studio-form" class="glass-card form-card" novalidate>
+              <h2 class="panel-title">Customize Card</h2>
+
+              <div class="form-group">
+                <label for="card-heading-select" class="field-label">Card Heading Preset</label>
+                <select id="card-heading-select" class="form-select"></select>
+              </div>
+
+              <div class="form-group">
+                <label for="card-custom-heading" class="field-label">Or Edit Heading Text</label>
+                <input type="text" id="card-custom-heading" class="form-input" maxlength="60" />
+              </div>
+
+              <div class="form-group">
+                <label for="card-recipient-input" class="field-label">Recipient Name</label>
+                <input type="text" id="card-recipient-input" class="form-input" placeholder="e.g., Event Organizing Committee" maxlength="60" />
+              </div>
+
+              <div class="form-group">
+                <label for="card-student-input" class="field-label">From (Student Name)</label>
+                <input type="text" id="card-student-input" class="form-input" placeholder="An HND IT Student" maxlength="60" />
+              </div>
+
+              <div class="form-group">
+                <label for="card-event-input" class="field-label">Event Title</label>
+                <input type="text" id="card-event-input" class="form-input" maxlength="80" />
+              </div>
+
+              <div class="form-group">
+                <label for="card-dedication-input" class="field-label">Short Dedication Message</label>
+                <textarea id="card-dedication-input" class="form-textarea" rows="3" maxlength="220"></textarea>
+              </div>
+
+              <div class="form-group">
+                <span class="field-label">Card Visual Design</span>
+                <div class="card-style-grid" id="card-style-selector" role="radiogroup" aria-label="Select Card Visual Style">
+                  <!-- Populated via cards.js -->
+                </div>
+              </div>
+
+              <div class="form-actions">
+                <button type="button" id="download-card-btn" class="btn btn-gold">Download Card PNG</button>
+                <button type="button" id="reset-card-btn" class="btn btn-ghost">Reset Card</button>
+              </div>
+            </form>
+
+            <!-- Interactive Card Live Stage -->
+            <div class="card-stage-wrap">
+              <div id="digital-card-preview" class="digital-card style-midnight-gold" aria-live="polite">
+                <div class="card-circuit-overlay" aria-hidden="true"></div>
+                <div class="digital-card-inner">
+                  <div class="digital-card-top">
+                    <span class="digital-card-kicker mono-num">AI HORIZON 2026 · EASTERN PROVINCE</span>
+                    <span class="digital-card-date mono-num">December 2026</span>
+                  </div>
+                  <div class="digital-card-center">
+                    <p class="digital-card-to">Presented with Gratitude To</p>
+                    <h2 id="preview-card-recipient" class="digital-card-recipient">Everyone Behind AI Horizon 2026</h2>
+                    <h3 id="preview-card-heading" class="digital-card-heading gold-gradient-text">Thank You, AI Horizon 2026</h3>
+                    <p id="preview-card-dedication" class="digital-card-dedication">
+                      Thank you for inspiring minds, fostering innovation, and empowering students across ATI Trincomalee and the Eastern Province.
+                    </p>
+                  </div>
+                  <div class="digital-card-bottom">
+                    <div>
+                      <span class="digital-card-meta-label">Honoring Contribution To</span>
+                      <strong id="preview-card-event" class="digital-card-event">AI Horizon – Grand Final &amp; Associated Events</strong>
+                    </div>
+                    <div class="digital-card-sign">
+                      <span class="digital-card-meta-label">With Sincere Appreciation</span>
+                      <strong id="preview-card-student">An HND IT Student · ATI Trincomalee</strong>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <p class="meta-text stage-caption">
+                High-resolution PNG export renders at <span class="mono-num">1600 &times; 1000 px</span> using HTML5 Canvas directly on your device.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           PAGE 7: EVENT MEMORIES & GALLERY
+           ================================================================= -->
+      <section id="page-gallery" class="page-section" data-page="gallery" aria-labelledby="gallery-heading" hidden>
+        <div class="container">
+          <div class="page-header">
+            <span class="section-index mono-num">Page 07 · Authentic Archive</span>
+            <h1 id="gallery-heading" class="page-title">Event Memories &amp; Gallery</h1>
+            <p class="page-lead">
+              A dedicated space for authentic photographs and videos supplied or authorized by the student and event organizers across all seven AI Horizon 2026 categories.
+            </p>
+          </div>
+
+          <div class="notice-banner" role="note">
+            <strong>Authentic Media Policy:</strong> No fabricated event photographs are included. Use the media uploader below to add real photographs or authorized videos from AI Horizon 2026; uploaded items are persisted locally in your browser's IndexedDB storage.
+          </div>
+
+          <!-- Upload Authentic Media Panel -->
+          <div class="glass-card gallery-upload-panel">
+            <div class="section-head-row">
+              <div>
+                <h2 class="panel-title">Add Authentic Event Photo or Video</h2>
+                <p class="meta-text">Supported formats: JPG, PNG, WebP images or MP4, WebM event clips.</p>
+              </div>
+              <button type="button" id="toggle-upload-panel" class="btn btn-outline-gold btn-sm" aria-expanded="false">
+                Add Media Item
+              </button>
+            </div>
+
+            <form id="gallery-upload-form" class="upload-form" hidden novalidate>
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="gallery-file-input" class="field-label">Select Photo or Video File <span aria-hidden="true">*</span></label>
+                  <input type="file" id="gallery-file-input" class="form-input" accept="image/*,video/mp4,video/webm" required />
+                  <span class="field-error" id="err-gallery-file" role="alert"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="gallery-category-input" class="field-label">Gallery Category <span aria-hidden="true">*</span></label>
+                  <select id="gallery-category-input" class="form-select" required></select>
+                </div>
+              </div>
+
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="gallery-title-input" class="field-label">Memory Title <span aria-hidden="true">*</span></label>
+                  <input type="text" id="gallery-title-input" class="form-input" placeholder="e.g., Robotics Expo Prototype Demonstration" required />
+                  <span class="field-error" id="err-gallery-title" role="alert"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="gallery-credit-input" class="field-label">Photographer / Authorized Source</label>
+                  <input type="text" id="gallery-credit-input" class="form-input" placeholder="e.g., Student Media Team / Organizer" />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="gallery-caption-input" class="field-label">Description / Caption</label>
+                <input type="text" id="gallery-caption-input" class="form-input" placeholder="Describe this authentic moment from AI Horizon 2026" />
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-gold">Save to Gallery</button>
+                <button type="button" id="cancel-upload-btn" class="btn btn-ghost">Cancel</button>
+              </div>
+            </form>
+          </div>
+
+          <!-- Category Filter Tabs -->
+          <div class="segmented-bar gallery-filters" id="gallery-category-tabs" role="tablist" aria-label="Gallery Categories">
+            <!-- Populated via gallery.js -->
+          </div>
+
+          <!-- Responsive Gallery Grid -->
+          <div id="gallery-grid" class="gallery-grid">
+            <!-- Populated via gallery.js -->
+          </div>
+
+          <!-- Video Showcase Area -->
+          <div class="section-block">
+            <span class="section-index mono-num">Video Showcase</span>
+            <h2 class="section-heading">Authorized Event Video Clips</h2>
+            <div id="video-showcase-grid" class="video-grid">
+              <!-- Populated via gallery.js -->
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           PAGE 8: CONTACT & FEEDBACK
+           ================================================================= -->
+      <section id="page-feedback" class="page-section" data-page="feedback" aria-labelledby="feedback-heading" hidden>
+        <div class="container">
+          <div class="page-header">
+            <span class="section-index mono-num">Page 08 · Feedback &amp; Reflections</span>
+            <h1 id="feedback-heading" class="page-title">Contact &amp; Appreciation Feedback</h1>
+            <p class="page-lead">
+              Share your reflections, appreciation notes, or project feedback regarding AI Horizon 2026 and this student tribute website.
+            </p>
+          </div>
+
+          <div class="notice-banner" role="note">
+            <strong>Local Storage Notice:</strong> All feedback submissions are validated and stored locally in your browser via <code>localStorage</code>. They are not transmitted to event organizers or external servers unless a backend or email service is integrated.
+          </div>
+
+          <div class="split-workspace">
+            <!-- Feedback Form -->
+            <form id="feedback-form" class="glass-card form-card" novalidate>
+              <h2 class="panel-title">Submit Feedback</h2>
+
+              <div class="form-group">
+                <label for="fb-name" class="field-label">Student / Visitor Name <span aria-hidden="true">*</span></label>
+                <input type="text" id="fb-name" class="form-input" placeholder="Enter your full name" required minlength="2" />
+                <span class="field-error" id="err-fb-name" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="fb-email" class="field-label">Email Address <span aria-hidden="true">*</span></label>
+                <input type="email" id="fb-email" class="form-input" placeholder="name@example.com" required />
+                <span class="field-error" id="err-fb-email" role="alert"></span>
+              </div>
+
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="fb-event" class="field-label">Related Event <span aria-hidden="true">*</span></label>
+                  <select id="fb-event" class="form-select" required>
+                    <option value="">Choose an event...</option>
+                    <option value="AI Horizon Grand Final 2026">AI Horizon Grand Final 2026</option>
+                    <option value="Robotics Expo 2026">Robotics Expo 2026</option>
+                    <option value="AI Literacy Programme 2026">AI Literacy Programme 2026</option>
+                    <option value="Appreciation Awarding Ceremony – December 2026">Appreciation Awarding Ceremony – December 2026</option>
+                    <option value="General Website Feedback">General Website Feedback</option>
+                  </select>
+                  <span class="field-error" id="err-fb-event" role="alert"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="fb-subject" class="field-label">Subject <span aria-hidden="true">*</span></label>
+                  <input type="text" id="fb-subject" class="form-input" placeholder="Topic of feedback" required minlength="3" />
+                  <span class="field-error" id="err-fb-subject" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="fb-message" class="field-label">Message <span aria-hidden="true">*</span></label>
+                <textarea id="fb-message" class="form-textarea" rows="5" placeholder="Write your message or reflection (minimum 10 characters)..." required minlength="10"></textarea>
+                <span class="field-error" id="err-fb-message" role="alert"></span>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-gold">Save Feedback Locally</button>
+                <button type="reset" class="btn btn-ghost">Clear Fields</button>
+              </div>
+            </form>
+
+            <!-- Local Feedback History -->
+            <div class="glass-card history-card">
+              <div class="section-head-row">
+                <div>
+                  <h2 class="panel-title">Local Feedback History (<span id="fb-history-count" class="mono-num">0</span>)</h2>
+                  <p class="meta-text">Stored exclusively in this browser's <code>localStorage</code>.</p>
+                </div>
+                <div class="history-actions">
+                  <button type="button" id="export-fb-btn" class="btn btn-outline-gold btn-sm">Export JSON</button>
+                  <button type="button" id="clear-fb-btn" class="btn btn-ghost btn-sm">Clear All</button>
+                </div>
+              </div>
+
+              <div id="feedback-history-list" class="feedback-history-list" aria-live="polite">
+                <!-- Populated via feedback.js -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sequential Page Navigation Footer Bar -->
+      <div class="container page-pager" id="page-pager">
+        <button type="button" id="prev-page-btn" class="btn btn-ghost btn-sm">&larr; Previous Page</button>
+        <span id="page-pager-label" class="meta-text mono-num">Page 01 of 08</span>
+        <button type="button" id="next-page-btn" class="btn btn-outline-gold btn-sm">Next Page &rarr;</button>
+      </div>
+    </main>
+
+    <!-- Lightbox Modal for Gallery -->
+    <div id="gallery-lightbox" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+      <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
+      <div class="lightbox-dialog">
+        <div class="lightbox-header">
+          <div>
+            <span id="lightbox-category" class="meta-text mono-num"></span>
+            <h2 id="lightbox-title" class="lightbox-title"></h2>
+          </div>
+          <button type="button" id="lightbox-close" class="icon-btn" aria-label="Close lightbox">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18" />
+              <line x1="6" y1="6" x2="18" y2="18" />
+            </svg>
+          </button>
+        </div>
+        <div id="lightbox-media-container" class="lightbox-media"></div>
+        <div class="lightbox-footer">
+          <p id="lightbox-caption" class="lightbox-caption"></p>
+          <div class="lightbox-nav">
+            <button type="button" id="lightbox-prev" class="btn btn-ghost btn-sm">&larr; Previous</button>
+            <button type="button" id="lightbox-next" class="btn btn-ghost btn-sm">Next &rarr;</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Toast Notification Container -->
+    <div id="toast-container" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+    <!-- Professional Footer -->
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand-col">
+          <span class="footer-wordmark">AI Horizon 2026</span>
+          <p class="footer-desc">
+            A personal HND in Information Technology student digital tribute of gratitude from ATI Trincomalee, Eastern Province, Sri Lanka.
+          </p>
+          <p class="footer-disclaimer">
+            Personal student project · Not an official ATI or AI Horizon institutional website.
+          </p>
+        </div>
+
+        <div class="footer-links-col">
+          <h3 class="footer-heading">Pages</h3>
+          <ul class="footer-link-list">
+            <li><a href="#home" data-route="home">01. Home</a></li>
+            <li><a href="#about" data-route="about">02. About Project</a></li>
+            <li><a href="#events" data-route="events">03. Events &amp; Activities</a></li>
+            <li><a href="#messages" data-route="messages">04. Special Messages</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links-col">
+          <h3 class="footer-heading">Interactive Tools</h3>
+          <ul class="footer-link-list">
+            <li><a href="#creator" data-route="creator">05. Message Creator</a></li>
+            <li><a href="#cards" data-route="cards">06. Digital Cards</a></li>
+            <li><a href="#gallery" data-route="gallery">07. Event Gallery</a></li>
+            <li><a href="#feedback" data-route="feedback">08. Contact &amp; Feedback</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links-col">
+          <h3 class="footer-heading">Tribute Scope</h3>
+          <ul class="footer-meta-list">
+            <li>AI Horizon – Grand Final 2026</li>
+            <li>Robotics Expo 2026</li>
+            <li>AI Literacy Programme 2026</li>
+            <li>Appreciation Awarding Ceremony – December 2026</li>
+          </ul>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <span>December 2026 · Eastern Province, Sri Lanka</span>
+        <span>Built with Vanilla HTML5, CSS3 &amp; ES6+ JavaScript</span>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/js/app.js"></script>
+  </body>
+</html>
